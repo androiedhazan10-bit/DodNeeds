@@ -55,6 +55,7 @@ public class FamilyMember {
     @ColumnInfo(name = "role")
     private FamilyRole role;
 
+
     @ColumnInfo(name = "joined_at")
     private long joinedAt;
 
